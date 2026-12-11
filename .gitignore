@@ -1,0 +1,40 @@
+# Ambiente e credenciais
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Artefatos gerados
+model/*.json
+model/*.joblib
+model/*.pkl
+historico.csv
+*.log
+static/qrcode.png
+main_api_backup.py
+
+# Armazenamento organizado em 21/11/2026
+.env*
+!.env.example
+!.env.template
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.wrangler/
+.organizacao/
+.tools/
+*.db
+*.sqlite*
+*.zip
+*.tar.gz
+dist/
+build/
+output/
+outputs/
+backups/

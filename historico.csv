@@ -1,0 +1,14 @@
+data,sintomas,doenca,prob
+2026-11-08T16:07:08,febre e tosse,Classe de teste,0.85
+2026-11-08T16:07:36,febre e tosse,Classe de teste,0.85
+2026-11-08T16:10:01,dor e febre,Febre Maculosa,0.8804239630699158
+2026-11-10T08:02:07,febre e tosse,Classe de teste,0.85
+2026-11-10T08:02:15,febre e tosse,Classe de teste,0.85
+2026-11-10T08:02:51,dor de cabeça,Anemia Falciforme,0.18934455513954163
+2026-11-10T08:03:17,diarreia e febre,Doença de Crohn,0.4842439889907837
+2026-11-10T08:03:41,dor de cabeça e tontura,Anemia Falciforme,0.1872631311416626
+2026-11-10T11:16:01,febre e tosse,Classe de teste,0.85
+2026-11-10T11:16:14,febre e tosse,Classe de teste,0.85
+2026-11-10T11:22:01,Dor de garganta e febre,Febre Maculosa,0.8800416588783264
+2026-11-10T11:22:12,Dor de dente,Anemia Falciforme,0.18934455513954163
+2026-11-10T11:35:58,febre e dor,Febre Maculosa,0.8804239630699158
