@@ -1,4 +1,8 @@
-# SaúdeIA
+# SaúdeIA — projeto didático do professor Wilson Luciano
+
+**Autoria do projeto e do material didático: professor Wilson Luciano — Programação para Engenharia Mecânica, DMEC/UFS.**
+
+Este repositório é uma cópia de estudo do [projeto original SaúdeIA](https://github.com/wilson-luciano/saudeia), mantida no perfil de Diego para acompanhamento acadêmico. Não representa um projeto autoral de Diego.
 
 Aplicação educacional em Python para classificação experimental de textos fictícios, com interface web e API JSON.
 
